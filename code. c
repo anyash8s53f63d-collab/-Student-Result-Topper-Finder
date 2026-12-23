@@ -1,4 +1,4 @@
-/ #include <stdio.h>
+#include <stdio.h>
 
 struct Student { char name[50]; int m1, m2, m3; int total; };
 
